@@ -1,0 +1,11 @@
+Here is a list of contacts.
+
+Primary contact: contact-person@my-company.com
+Support email: support@helpdesk.org
+Sales inquiry: sales.team+inquiry@business.co.uk
+
+Invalid emails: not-an-email@.com or justauser@domain
+Also contact user@example.com for more info.
+
+This is a duplicate for testing: support@helpdesk.org.
+Thank you!

@@ -1,0 +1,4 @@
+contact-person@my-company.com
+sales.team+inquiry@business.co.uk
+support@helpdesk.org
+user@example.com
